@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FIG - Serviette hygienique flushable</title>
+    <meta
+      name="description"
+      content="FIG: la premiere serviette hygienique flushable, discrete et biodegradbale."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="#hero" class="brand">
+        <img src="assets/fig-logo.png" alt="Logo FIG" class="brand-logo" />
+        <span class="brand-slogan">the pad that you need</span>
+      </a>
+      <nav class="nav">
+        <a href="#hero">Home</a>
+        <a href="#products">Produits</a>
+        <a href="#impact">Impact</a>
+        <a href="#support">Nous soutenir</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contactez-nous</a>
+      </nav>
+      <a href="#cta-final" class="btn btn-primary">Rejoindre FIG</a>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <h1>fig, une serviette hygienique flushable.</h1>
+            <p class="subtitle">Pensee pour la vraie vie. Ecologique. Sans compromis.</p>
+            <p>
+              Aujourd'hui, lors de vos regles vous devez choisir entre pratique MAIS
+              polluant ou ecologique MAIS contraignant.
+            </p>
+            <p>FIG refuse ce compromis. Et si la solution etait aussi simple que tirer la chasse ?</p>
+            <div class="hero-actions">
+              <a href="#products" class="btn btn-primary">Commander maintenant</a>
+              <a href="#support" class="btn btn-secondary">Soutenir FIG</a>
+            </div>
+          </div>
+          <aside class="hero-card">
+            <h2>Comment ca marche</h2>
+            <img
+              class="hero-how-image"
+              src="assets/mode-emploi.png"
+              alt="Comment ca marche FIG en 3 etapes"
+            />
+          </aside>
+        </div>
+      </section>
+
+      <section id="products" class="section alt">
+        <div class="container">
+          <h2>Nos produits FIG</h2>
+          <p class="section-text">
+            Choisis la protection qui correspond a ton flux, puis commande directement.
+          </p>
+          <div class="product-grid">
+            <article class="product-card">
+              <img
+                src="assets/fig-large.png"
+                alt="FIG Large"
+                class="product-card-image"
+              />
+              <h3>FIG Large - 4.50 euros</h3>
+              <p>
+                Protection maximale pour les flux abondants. Confort, securite et
+                serenite, meme pendant la nuit.
+              </p>
+              <label for="qty-large">Quantite</label>
+              <input id="qty-large" type="number" min="1" value="1" />
+              <button type="button" class="btn btn-primary">Commander maintenant</button>
+            </article>
+
+            <article class="product-card">
+              <img
+                src="assets/fig-medium.png"
+                alt="FIG Medium"
+                class="product-card-image"
+              />
+              <h3>FIG Medium - 4.00 euros</h3>
+              <p>
+                Protection quotidienne ideale pour un flux normal. Equilibre parfait
+                entre discretion et efficacite.
+              </p>
+              <label for="qty-medium">Quantite</label>
+              <input id="qty-medium" type="number" min="1" value="1" />
+              <button type="button" class="btn btn-primary">Commander maintenant</button>
+            </article>
+
+            <article class="product-card">
+              <img
+                src="assets/fig-discret.png"
+                alt="FIG Discret protege-slip"
+                class="product-card-image"
+              />
+              <h3>FIG Discret (Protege-slip) - 3.50 euros</h3>
+              <p>
+                Ultra-fin pour une sensation de liberte au quotidien. Ideal en debut
+                ou fin de cycle, ou en complement.
+              </p>
+              <label for="qty-discret">Quantite</label>
+              <input id="qty-discret" type="number" min="1" value="1" />
+              <button type="button" class="btn btn-primary">Commander maintenant</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="problem" class="section alt">
+        <div class="container">
+          <h2>Tu connais cette situation ?</h2>
+          <p class="section-text">
+            Beaucoup de femmes doivent gerer une situation inconfortable au quotidien.
+          </p>
+          <div class="grid three">
+            <article class="card">
+              <h3>Gene</h3>
+              <p>Jeter une serviette peut etre stressant dans un espace partage.</p>
+            </article>
+            <article class="card">
+              <h3>Odeur</h3>
+              <p>Un inconfort qui impacte la confiance, surtout a l'exterieur.</p>
+            </article>
+            <article class="card">
+              <h3>Transport</h3>
+              <p>Pas toujours simple de rester discrete en deplacement.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-transition" aria-hidden="true">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <section id="solution" class="section">
+        <div class="container">
+          <h2>Notre solution</h2>
+          <p class="section-text">
+            FIG combine praticite et ecologie. La serviette se desagrege rapidement dans l'eau,
+            comme un papier toilette renforce. Donc aucun risque pour les canalisations domestiques.
+          </p>
+          <div class="grid three">
+            <article class="card"><h3>Flushable</h3><p>Jetable dans les toilettes.</p></article>
+            <article class="card"><h3>Biodegradable</h3><p>Materiaux naturels et responsables.</p></article>
+            <article class="card"><h3>Sans compromis</h3><p>Confort, discretion et securite plomberie.</p></article>
+          </div>
+          <div class="center-action">
+            <a
+              class="btn btn-secondary"
+              href="https://vermilion-hawk-10w5qh0.mystrikingly.com/store/products/fig-boite-serviettes-hygeniques-x10"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Acheter maintenant - FIG boite x10 ($4.00)</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="impact" class="section">
+        <div class="container">
+          <h2>Impact positif</h2>
+          <img
+            class="section-image section-banner"
+            src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=80"
+            alt="Nature verte representant l'impact ecologique"
+          />
+          <div class="grid three">
+            <article class="card"><h3>0 dechet visible</h3><p>Confort psychologique immediat.</p></article>
+            <article class="card"><h3>Moins de pollution</h3><p>Reduction des dechets non geres.</p></article>
+            <article class="card"><h3>Materiaux responsables</h3><p>Approche plus durable de l'hygiene.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="support" class="section alt">
+        <div class="container">
+          <h2>Nous soutenir</h2>
+          <p class="section-text">
+            Ou en sommes-nous ? Concept valide, premiers tests materiaux faits,
+            tests de desagregation en cours, prototype final puis mise en production.
+          </p>
+          <div class="grid two-col">
+            <article class="card">
+              <h3>Avancement</h3>
+              <ul class="list-check">
+                <li>Concept valide</li>
+                <li>Premiers tests materiaux</li>
+                <li>Tests de desagregation en cours</li>
+                <li>Prototype final (prochaine etape)</li>
+                <li>Mise en production (prochaine etape)</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Pourquoi on a besoin de vous ?</h3>
+              <ul class="list-check">
+                <li>Finaliser la R&D</li>
+                <li>Lancer les tests reglementaires</li>
+                <li>Produire les premieres unites</li>
+                <li>Lancer FIG sur le marche</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="faq">
+        <div class="container">
+          <h2>FAQ</h2>
+          <details>
+            <summary>Est-ce que ca bouche les toilettes ?</summary>
+            <p>Non, le design de FIG est pense pour respecter la plomberie domestique.</p>
+          </details>
+          <details>
+            <summary>Est-ce vraiment biodegradable ?</summary>
+            <p>Oui, FIG repose sur des materiaux biodegradables adaptes a l'usage intime.</p>
+          </details>
+          <details>
+            <summary>Est-ce sur pour la sante ?</summary>
+            <p>Oui, les tests sont realises avec des standards d'hygiene stricts.</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="cta-final" class="section cta">
+        <div class="container cta-wrap">
+          <h2>Rejoins FIG</h2>
+          <p>Une seule action: inscris-toi pour acceder au lancement.</p>
+          <a href="#" class="btn btn-primary">Rejoindre FIG</a>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2>Contactez-nous</h2>
+          <p class="section-text">Nom · E-mail · Message</p>
+          <form class="contact-form">
+            <input type="text" placeholder="Nom" />
+            <input type="email" placeholder="E-mail" />
+            <textarea rows="4" placeholder="Message"></textarea>
+            <button type="button" class="btn btn-primary">Envoyer</button>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <img src="assets/fig-logo.png" alt="Logo FIG" class="footer-logo" />
+        <p>contact@fig.com</p>
+        <p>Instagram · LinkedIn</p>
+        <p>Mentions legales</p>
+      </div>
+    </footer>
+  </body>
+</html>
